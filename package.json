@@ -10,7 +10,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@react-router/node": "^7.18.7",
+    "@react-router/node": "^8.5.3",
     "@react-router/serve": "^7.18.7",
     "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.104.0",
